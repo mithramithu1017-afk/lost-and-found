@@ -4,7 +4,7 @@
 // (These settings are not secret. Your security rules protect the data.)
 
 export const firebaseConfig = {
-  apiKey: "AIzaSyDCOlT4FNASNfapmJyZJ_uhEL-Vx7TnqTk",
+   apiKey: "AIzaSyDCOlT4FNASNfapmJyZJ_uhEL-Vx7TnqTk",
   authDomain: "lost-found-123-43f0e.firebaseapp.com",
   projectId: "lost-found-123-43f0e",
   storageBucket: "lost-found-123-43f0e.firebasestorage.app",
